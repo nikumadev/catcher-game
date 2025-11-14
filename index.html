@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Catcher</title>
+    <link rel="shortcut icon" href="/assets/ji.jpg" type="image/jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-W2389NHMDM"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-W2389NHMDM");
+    </script>
+  </head>
+  <body>
+    <h1>Babita Ji Catcher</h1>
+    <p class="description">
+      You are <span class="label">Jetha Lal</span
+      ><img src="./assets/jetha.avif" alt="" /> and your job is to catch
+      <span class="label">babita ji</span><img src="./assets/ji.jpg" alt="" />.
+    </p>
+    <div class="scoreboard">
+      <div class="scorecard">
+        <span>Score:</span>
+        <span id="score">0</span>
+      </div>
+      <div class="timecard">
+        <span>Time Left:</span>
+        <span id="time">60 sec</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="arena">
+        <div class="square" id="1"></div>
+        <div class="square" id="2"></div>
+        <div class="square" id="3"></div>
+        <div class="square" id="4"></div>
+        <div class="square" id="5"></div>
+        <div class="square" id="6"></div>
+        <div class="square" id="7"></div>
+        <div class="square" id="8"></div>
+        <div class="square" id="9"></div>
+        <div class="square" id="10"></div>
+        <div class="square" id="11"></div>
+        <div class="square" id="12"></div>
+        <div class="square" id="13"></div>
+        <div class="square" id="14"></div>
+        <div class="square" id="15"></div>
+        <div class="square" id="16"></div>
+        <div class="square" id="17"></div>
+        <div class="square" id="18"></div>
+        <div class="square" id="19"></div>
+        <div class="square" id="20"></div>
+        <div class="square" id="21"></div>
+        <div class="square" id="22"></div>
+        <div class="square" id="23"></div>
+        <div class="square" id="24"></div>
+        <div class="square" id="25"></div>
+        <div class="square" id="26"></div>
+        <div class="square" id="27"></div>
+      </div>
+    </div>
+
+    <p class="rules">
+      Catch babita ji atleast <strong>10 times</strong> in
+      <strong>60 sec</strong> to win the game<img
+        src="./assets/catcher.webp"
+        alt=""
+      />.
+    </p>
+    <div class="btn">
+      <button id="start">Start</button>
+      <button id="reset">Reset</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
