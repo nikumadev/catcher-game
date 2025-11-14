@@ -44,7 +44,7 @@ function startGame() {
     });
 
     function moveEmoji() {
-        timerId = setInterval(randomSquare, 1000);
+        timerId = setInterval(randomSquare, 500);
     }
     moveEmoji();
 
